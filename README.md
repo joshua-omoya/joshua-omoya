@@ -13,7 +13,7 @@
 <img src="./Spiceworks.png" width="45" height="190" />
 <img src="./Entra ID.jpg" width="70" height="150" />
 
-<h2>⭐ Featured Projects:</h2>
+<h2>⭐ Features:</h2>
 
 - Project 1  
 - Project 2 

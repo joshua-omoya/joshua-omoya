@@ -14,7 +14,7 @@
 
 <h2>⭐ Featured Projects:</h2>
 
-- Project 1  
+- Project 1 - Active Directory (Working with 1000 users) 
 - Project 2 
 
 

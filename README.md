@@ -26,7 +26,7 @@
 
 <h2>📃 Certifications:</h2>
 
-- <a href="https://www.credly.com/badges/c0170faa-7215-4ee6-ab48-d27fdb98a5e0/public_url">CompTIA A+<a/h>
+- <a href="https://www.credly.com/badges/c0170faa-7215-4ee6-ab48-d27fdb98a5e0/public_url">CompTIA A+<a/>
 - <a href="https://coursera.org/share/1228d354dd6d68f13d6930f961721df9">Google IT Support Professional Certificate<a/>
 
 

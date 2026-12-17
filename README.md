@@ -14,7 +14,7 @@
 
 <h2>⭐ Featured Projects:</h2>
 
-- Project 1 
+- Active Directory Deployment Configuration 
 - Project 2 
 
 

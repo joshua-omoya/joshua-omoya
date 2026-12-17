@@ -14,7 +14,7 @@
 
 <h2>⭐ Featured Projects:</h2>
 
-- Active Directory Deployment Configuration 
+- <a href="https://github.com/joshua-omoya/AD-Deployment-Configuration">Active Directory Deployment Configuration<a/>
 - Project 2 
 
 
